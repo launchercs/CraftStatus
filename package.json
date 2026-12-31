@@ -1,0 +1,11 @@
+{
+  "name": "minecraft-status-api",
+  "version": "3.13.0",
+  "description": "Zero-dependency local REST API for Minecraft Java & Bedrock server status",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18.0.0" },
+  "dependencies": {},
+  "license": "MIT"
+}
